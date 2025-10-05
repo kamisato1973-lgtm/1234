@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Неоновые Шахматы - Токио Стиль</title>
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Японские шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Zen+Kaku+Gothic+New:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="chess-container">
+        <header class="chess-header">
+            <h1 class="chess-title">Неоновые Шахматы</h1>
+            <div class="chess-controls">
+                <button class="control-btn" id="resetBtn">Новая игра</button>
+                <button class="control-btn" id="undoBtn">Отменить ход</button>
+            </div>
+        </header>
+        
+        <main class="chess-main">
+            <div class="chess-board" id="chessBoard">
+                <!-- Шахматная доска будет создана через JavaScript -->
+            </div>
+            
+            <div class="chess-info">
+                <div class="current-player">
+                    <span class="player-label">Режим:</span>
+                    <span class="player-name" id="currentPlayer">Симулятор</span>
+                </div>
+                <div class="game-status" id="gameStatus">Готов к обучению</div>
+                
+                <div class="move-controls">
+                    <button class="control-btn" id="showMovesBtn">Показать ходы</button>
+                    <button class="control-btn" id="clearMovesBtn">Очистить ходы</button>
+                </div>
+                
+                <div class="moves-log" id="movesLog">
+                    <h3>Запись ходов:</h3>
+                    <div class="moves-list" id="movesList">
+                        <p class="no-moves">Ходы не записаны</p>
+                    </div>
+                </div>
+                
+                <div class="moves-display" id="movesDisplay" style="display: none;">
+                    <h3>Текстовая запись ходов:</h3>
+                    <textarea id="movesText" readonly></textarea>
+                    <button class="control-btn" id="copyMovesBtn">Копировать</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
